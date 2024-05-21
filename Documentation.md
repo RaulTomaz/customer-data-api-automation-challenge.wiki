@@ -64,4 +64,9 @@ There are parts of the system in portuguese when it should be in english.
 More details of how to reproduce the issues can be found in the [Bug List tab of the spreadsheet](https://github.com/RaulTomaz/customer-data-api-automation-challenge/blob/main/test_plan_challenge.xlsx)
 
 # OpenApi & readme notes
+
+Can be found inside the [Notes tab for the spreadsheet](https://github.com/RaulTomaz/customer-data-api-automation-challenge/blob/main/test_plan_challenge.xlsx). It is divided as open api observations for the document, and also for the github README of the project.
+
 # Security test plan
+
+
