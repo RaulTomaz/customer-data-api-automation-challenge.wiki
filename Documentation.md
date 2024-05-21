@@ -69,4 +69,6 @@ Can be found inside the [Notes tab for the spreadsheet](https://github.com/RaulT
 
 # Security test plan
 
+It can be found inside the [Security Test Plan tab for the spreadsheet](https://github.com/RaulTomaz/customer-data-api-automation-challenge/blob/main/test_plan_challenge.xlsx). It is divided between authorization and data validation, and it contains some points to serve as mitigation for risk assessment, and some tools that can help achieving this.
 
+More at [Guru99 Security Testing](https://www.guru99.com/what-is-security-testing.html)
