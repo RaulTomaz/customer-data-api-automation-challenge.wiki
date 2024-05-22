@@ -24,7 +24,10 @@ Automation challenge
 
 **Main Folder**
 
-It contains the packages **config**, **data**, **domain**, 
+It contains the packages:    
+
+ **config**: Keeps the BaseUrl and Route config classes, directly connected with the application file for the environment variables;    
+ **data**: , **domain**, 
 
 # GitHub Actions
 # Running tests locally
