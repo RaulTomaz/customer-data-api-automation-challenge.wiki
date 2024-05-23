@@ -44,30 +44,30 @@ Contains a **Dockerfile** and a **compose.yaml** that can be used for local exec
 
 # Running tests locally
 
-This project can be easily configured for execution as it maintains a docker container with the needed dependencies for running the tests. For this, the following steps need to be followed:
+This project's local execution maintains a docker container with the needed dependencies for running the tests.
 
 **Pre condition**    
 The customer-data-api project needs to be running beforehand ([see README for more details](https://bitbucket.org/thiagohcn/customer-data-api-java/src/master/))
 
-Clone the project:    
+Clone the project    
 ```
 git clone https://github.com/RaulTomaz/customer-data-api-automation-challenge.git
 ```
 
-Enter the diretory
+Make sure the command line path is pointing to the project's root
 ```
 cd customer-data-api-automation-challenge
 ```
    
-Copy the example .env file
+Create a .env file from the .env.example
 ```
 cp .env.example .env
 ```
     
-The ``LOCAL_BASE_URL`` must have the IP of the machine that the project will run as the address, the port should be kept as 8080.
+The ``LOCAL_BASE_URL`` must have the IP of the machine that the project will run as the address. The port should be kept as 8080.
 
 ```
-LOCAL_BASE_URL=<localip>:8080/test-api/ 
+LOCAL_BASE_URL=http://<localip>:8080/test-api/ 
 ROUTE_ACCT_ID=accounts/v1/account -- must have the same value in .env
 ROUTE_ACCT_LIST=accounts/v1/accounts -- must have the same value in .env
 ROUTE_INVALID_ROUTE_ACCT_LIST=accountss/v1/accountss
@@ -78,7 +78,7 @@ ROUTE_INVALID_UUID_ACCT_ID=/aaa
 ```    
 **Note:** You can check the IP address by typing ``ipconfig /all`` in **mac** and **windows**, and ``ip a`` for **linux distros**.
 
-With the previous steps already taken care of, it is just a matter of starting your containers in the terminal pointing at the root of the project.
+Build and start the container.
 ```
 docker compose up --build
 ```
