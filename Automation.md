@@ -42,6 +42,31 @@ Tests for the **account** endpoints, as well as a **service** package that keeps
 
 Contains a **Dockerfile** and a **compose.yaml** that can be used for local execution of the project.
 
-# GitHub Actions
 # Running tests locally
+
+This project can be easily configured for execution as it maintains a docker container with the needed dependencies for running the tests. For this, the following steps need to be followed:
+
+**Pre condition**    
+The customer-data-api project needs to be running beforehand ([see README for more details](https://bitbucket.org/thiagohcn/customer-data-api-java/src/master/))
+
+1 - Git clone the project: ``git clone https://github.com/RaulTomaz/customer-data-api-automation-challenge.git`` 
+   
+2 - Create a .env file in the project's root. **IMPORTANT**: The name of the file needs to be .env, as it's specified in the compose.yaml file.
+
+![image](https://github.com/RaulTomaz/customer-data-api-automation-challenge/assets/31389280/680b3fdd-51d2-450e-bba0-bdf65c4e0dd8)
+
+    
+3 - In the .env file, the ``LOCAL_BASE_URL`` must have the IP of the machine that the project will run as the address, the port should be kept as 8080. A .env.example file can be found at the same location for helping:
+
+```
+LOCAL_BASE_URL=<localip>:8080/test-api/ 
+ROUTE_ACCT_ID=accounts/v1/account -- must have the same value in .env
+ROUTE_ACCT_LIST=accounts/v1/accounts -- must have the same value in .env
+ROUTE_INVALID_ROUTE_ACCT_LIST=accountss/v1/accountss
+ROUTE_INVALID_ROUTE_ACCT_ID=accountss/v1/accountss
+ROUTE_INVALID_ACCT_ID=/e58c4536-454a-4608-8bf8-f0389d2ed431
+ROUTE_VALID_ACCT_ID=/87caf37b-f70f-440c-bacd-3b9399ca5d74 -- can be changed to the other mocked data in .env
+ROUTE_INVALID_UUID_ACCT_ID=/aaa
+```
+
 # Generating allure report
