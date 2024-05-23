@@ -73,7 +73,10 @@ ROUTE_INVALID_UUID_ACCT_ID=/aaa
 ```    
 **Note:** You can check the IP address by typing ``ipconfig /all`` in **mac** and **windows**, and ``ip a`` for **linux distros**.
 
-4 - With the previous steps already taken care of, it is just a matter of running ``docker compose up --build`` in the terminal pointing at the root of the project.
+4 - With the previous steps already taken care of, it is just a matter of starting your containers in the terminal pointing at the root of the project.
+```
+docker compose up --build
+```
 
 ![image](https://github.com/RaulTomaz/customer-data-api-automation-challenge/assets/31389280/80c362fd-a196-437d-9a9b-5475e853cb52)
 
