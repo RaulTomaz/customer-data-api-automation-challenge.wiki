@@ -49,15 +49,15 @@ This project can be easily configured for execution as it maintains a docker con
 **Pre condition**    
 The customer-data-api project needs to be running beforehand ([see README for more details](https://bitbucket.org/thiagohcn/customer-data-api-java/src/master/))
 
-1 - Git clone the project:    
+1 - Clone the project:    
 ```
 git clone https://github.com/RaulTomaz/customer-data-api-automation-challenge.git
 ```
    
-2 - Create a .env file in the project's root. **IMPORTANT**: The name of the file needs to be .env, as it is specified in the ``compose.yaml`` file.
-
-![image](https://github.com/RaulTomaz/customer-data-api-automation-challenge/assets/31389280/680b3fdd-51d2-450e-bba0-bdf65c4e0dd8)
-
+2 - Create a .env file in the project's root.
+```
+cp .env.example .env
+```
     
 3 - In the .env file, the ``LOCAL_BASE_URL`` must have the IP of the machine that the project will run as the address, the port should be kept as 8080. A .env.example file can be found at the same location for helping:
 
