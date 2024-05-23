@@ -49,17 +49,22 @@ This project can be easily configured for execution as it maintains a docker con
 **Pre condition**    
 The customer-data-api project needs to be running beforehand ([see README for more details](https://bitbucket.org/thiagohcn/customer-data-api-java/src/master/))
 
-1 - Clone the project:    
+Clone the project:    
 ```
 git clone https://github.com/RaulTomaz/customer-data-api-automation-challenge.git
 ```
+
+Enter the diretory
+```
+cd customer-data-api-automation-challenge
+```
    
-2 - Create a .env file in the project's root.
+Copy the example .env file
 ```
 cp .env.example .env
 ```
     
-3 - In the .env file, the ``LOCAL_BASE_URL`` must have the IP of the machine that the project will run as the address, the port should be kept as 8080. A .env.example file can be found at the same location for helping:
+The ``LOCAL_BASE_URL`` must have the IP of the machine that the project will run as the address, the port should be kept as 8080.
 
 ```
 LOCAL_BASE_URL=<localip>:8080/test-api/ 
@@ -73,7 +78,7 @@ ROUTE_INVALID_UUID_ACCT_ID=/aaa
 ```    
 **Note:** You can check the IP address by typing ``ipconfig /all`` in **mac** and **windows**, and ``ip a`` for **linux distros**.
 
-4 - With the previous steps already taken care of, it is just a matter of starting your containers in the terminal pointing at the root of the project.
+With the previous steps already taken care of, it is just a matter of starting your containers in the terminal pointing at the root of the project.
 ```
 docker compose up --build
 ```
