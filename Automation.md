@@ -51,7 +51,7 @@ The customer-data-api project needs to be running beforehand ([see README for mo
 
 1 - Git clone the project: ``git clone https://github.com/RaulTomaz/customer-data-api-automation-challenge.git`` 
    
-2 - Create a .env file in the project's root. **IMPORTANT**: The name of the file needs to be .env, as it's specified in the compose.yaml file.
+2 - Create a .env file in the project's root. **IMPORTANT**: The name of the file needs to be .env, as it is specified in the ``compose.yaml`` file.
 
 ![image](https://github.com/RaulTomaz/customer-data-api-automation-challenge/assets/31389280/680b3fdd-51d2-450e-bba0-bdf65c4e0dd8)
 
@@ -70,4 +70,13 @@ ROUTE_INVALID_UUID_ACCT_ID=/aaa
 ```    
 **Note:** You can check the IP address by typing ``ipconfig /all`` in **mac** and **windows**, and ``ip a`` for **linux distros**.
 
-# Generating allure report
+4 - With the previous steps already taken care of, it is just a matter of running ``docker compose up --build`` in the terminal pointing at the root of the project.
+
+![image](https://github.com/RaulTomaz/customer-data-api-automation-challenge/assets/31389280/80c362fd-a196-437d-9a9b-5475e853cb52)
+
+
+# Generate allure report
+
+At the end of the execution, the ``allure serve <path>`` command will be executed, as stated in docker compose file, and it will stay online through the container, keeping the connection alive. To access the report, type ``http://<localIpAddress>:4444/index.html`` in any browser to see the test suite information.
+
+![image](https://github.com/RaulTomaz/customer-data-api-automation-challenge/assets/31389280/70dd7685-9796-4b55-b9e1-e474c250488d)
