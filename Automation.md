@@ -67,6 +67,7 @@ ROUTE_INVALID_ROUTE_ACCT_ID=accountss/v1/accountss
 ROUTE_INVALID_ACCT_ID=/e58c4536-454a-4608-8bf8-f0389d2ed431
 ROUTE_VALID_ACCT_ID=/87caf37b-f70f-440c-bacd-3b9399ca5d74 -- can be changed to the other mocked data in .env
 ROUTE_INVALID_UUID_ACCT_ID=/aaa
-```
+```    
+**Note:** You can check the IP address by typing ``ipconfig /all`` in **mac** and **windows**, and ``ip a`` for **linux distros**.
 
 # Generating allure report
